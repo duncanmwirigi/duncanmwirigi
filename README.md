@@ -52,14 +52,15 @@ AWS · Google Cloud · Docker · Terraform · Linux · CI/CD
 **Data Engineering & Storage**
 PostgreSQL · Redis · Vector Databases
 
-### Areas of Application
 
-I am particularly interested in applying AI and intelligent automation to:
+### Areas of Interest and Application
 
-- Enterprise systems and business process automation.
-- Intelligent assistants and autonomous agents.
-- Compliance, certification, and regulatory workflows.
-- Scalable distributed and data-intensive systems.
+My interests lie in applying Artificial Intelligence, Machine Learning, and intelligent automation to solve complex real-world problems, particularly in:
+
+- **Enterprise AI and Intelligent Automation:** Building AI-powered enterprise systems, intelligent workflows, and business process automation solutions.
+- **Autonomous and Multi-Agent Systems:** Designing intelligent assistants, autonomous agents, and systems that support complex decision-making.
+- **AI Governance and Regulatory Technology:** Developing intelligent systems for compliance, certification, regulatory workflows, and trustworthy AI.
+- **Distributed and Scalable Systems:** Designing scalable, resilient architectures for data-intensive and AI-powered applications.
 
 ### Beyond Research
 
