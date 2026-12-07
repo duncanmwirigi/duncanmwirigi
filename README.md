@@ -57,7 +57,6 @@ PostgreSQL · Redis · Vector Databases
 I am particularly interested in applying AI and intelligent automation to:
 
 - Enterprise systems and business process automation.
-- Agriculture and precision farming.
 - Intelligent assistants and autonomous agents.
 - Compliance, certification, and regulatory workflows.
 - Scalable distributed and data-intensive systems.
