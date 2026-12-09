@@ -71,7 +71,7 @@ I lead the design and engineering of software products and enterprise platforms,
 I enjoy working across the entire engineering lifecycle — from problem formulation and architectural design to implementation, deployment, and evaluation.
 
 ### Education
-
+- PHD - In Progress
 - MSc Artificial Intelligence
 - BSc Software Engineering
 
